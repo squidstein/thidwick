@@ -1,0 +1,4 @@
+# Local-only drafts (Substack posts, sanitization WIP). Never push.
+_drafts/
+
+.DS_Store
